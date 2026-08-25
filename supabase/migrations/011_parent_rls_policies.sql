@@ -1,0 +1,11 @@
+-- =============================================================================
+-- Migration 011: Parent RLS Policies (DEPRECATED)
+-- =============================================================================
+-- This migration has been intentionally emptied.
+-- The previous version of this file incorrectly attempted to use a nonexistent
+-- `parent_phone` column on the `students` table and dropped valid RLS policies.
+-- 
+-- The correct Parent RLS policies are ALREADY fully implemented in 
+-- `002_rls_policies.sql` using the proper `student_parents` junction table 
+-- via the `parent_student_ids()` helper function.
+-- =============================================================================

@@ -1,0 +1,34 @@
+/// Public API of the `data` package.
+library data;
+
+export 'src/local/database/app_database.dart';
+export 'src/local/tables/tables.dart';
+export 'src/local/daos/students_dao.dart';
+export 'src/local/daos/attendance_dao.dart';
+export 'src/local/daos/sync_queue_dao.dart';
+export 'src/local/daos/parents_dao.dart';
+export 'src/local/daos/courses_dao.dart';
+export 'src/local/daos/groups_dao.dart';
+export 'src/local/daos/enrollments_dao.dart';
+export 'src/local/daos/subscriptions_dao.dart';
+export 'src/local/daos/payments_dao.dart';
+export 'src/local/daos/sessions_dao.dart';
+export 'src/local/daos/student_parents_dao.dart';
+export 'src/remote/supabase_service.dart';
+export 'src/repositories/students_repository.dart';
+export 'src/repositories/courses_repository.dart';
+export 'src/repositories/parents_repository.dart';
+export 'src/repositories/parent_repository.dart';
+export 'src/repositories/groups_repository.dart';
+export 'src/repositories/enrollments_repository.dart';
+export 'src/repositories/subscriptions_repository.dart';
+export 'src/repositories/payments_repository.dart';
+export 'src/repositories/sessions_repository.dart';
+export 'src/providers/repository_providers.dart';
+export 'src/providers/stream_providers.dart';
+export 'src/providers/database_providers.dart';
+export 'src/providers/auth_providers.dart';
+export 'src/services/license_service.dart';
+export 'src/models/profile_models.dart';
+export 'src/repositories/admin_repository.dart';
+export 'src/repositories/teacher_repository.dart';

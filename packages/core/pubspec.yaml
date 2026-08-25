@@ -1,0 +1,17 @@
+name: core
+description: "Core domain models, errors, constants, and utilities for the Student Management System."
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.20.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

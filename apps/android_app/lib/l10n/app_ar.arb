@@ -1,0 +1,25 @@
+{
+  "@@locale": "ar",
+  "appTitle": "نظام إدارة الطلاب",
+  "@appTitle": {
+    "description": "عنوان التطبيق"
+  },
+  "loginTitle": "تسجيل الدخول",
+  "loginSubtitle": "أدخل بريدك الإلكتروني وكلمة المرور للوصول إلى لوحة التحكم.",
+  "emailLabel": "البريد الإلكتروني",
+  "passwordLabel": "كلمة المرور",
+  "loginButton": "دخول",
+  "dashboard": "لوحة التحكم",
+  "students": "الطلاب",
+  "parents": "أولياء الأمور",
+  "courses": "الدورات",
+  "groups": "المجموعات",
+  "attendance": "الحضور",
+  "payments": "المدفوعات",
+  "settings": "الإعدادات",
+  "logout": "تسجيل الخروج",
+  "errorGeneric": "حدث خطأ ما",
+  "syncStatus": "حالة المزامنة",
+  "online": "متصل",
+  "offline": "غير متصل"
+}

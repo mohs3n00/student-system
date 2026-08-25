@@ -1,0 +1,86 @@
+name: android_app
+description: "Student Management System — Android Application for parents."
+version: 1.1.0+3
+publish_to: none
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  # Internal packages
+  core:
+    path: ../../packages/core
+  data:
+    path: ../../packages/data
+  ui_kit:
+    path: ../../packages/ui_kit
+
+  # State management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+  hooks_riverpod: ^2.6.1
+  flutter_hooks: ^0.20.5
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # QR (scan)
+
+  # Security
+  flutter_secure_storage: ^9.2.4
+
+  # Environment
+  flutter_dotenv: ^6.0.1
+
+  # Connectivity
+  connectivity_plus: ^6.1.4
+
+  # Utilities
+  uuid: ^4.5.1
+  intl: ^0.20.1
+  equatable: ^2.0.7
+
+  # Permissions
+  permission_handler: ^11.3.1
+  mobile_scanner: ^7.4.0
+  supabase_flutter: ^2.17.1
+  drift: ^2.34.3
+  qr_flutter: ^4.1.0
+  path_provider: ^2.1.6
+  share_plus: ^12.0.2
+  archive: ^4.0.9
+  gal: ^2.3.3
+  google_fonts: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  riverpod_generator: ^2.6.1
+  build_runner: ^2.4.14
+  custom_lint: ^0.7.5
+  riverpod_lint: ^2.6.1
+  flutter_launcher_icons: ^0.14.2
+  flutter_native_splash: ^2.4.3
+
+flutter_launcher_icons:
+  image_path: "assets/branding/hodori_logo.png"
+  android: true
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: "assets/branding/hodori_logo.png"
+  android: true
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - .env
+    - assets/branding/hodori_logo.png

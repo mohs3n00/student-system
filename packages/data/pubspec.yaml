@@ -1,0 +1,41 @@
+name: data
+description: "Data layer: Drift local database, Supabase remote client, and repositories for the Student Management System."
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core domain
+  core:
+    path: ../core
+
+  # Local database
+  drift: ^2.26.0
+  drift_flutter: ^0.3.1
+  sqlite3_flutter_libs: ^0.6.0+eol
+  path: ^1.9.1
+
+  # Cloud
+  supabase_flutter: ^2.8.4
+  sync_engine:
+    path: ../sync_engine
+  flutter_riverpod: ^2.5.1
+  http: ^1.2.0
+
+  # Utilities
+  uuid: ^4.5.1
+  flutter_secure_storage: ^9.2.4
+  dart_jsonwebtoken: ^3.4.1
+  flutter_dotenv: ^6.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.26.0
+  build_runner: ^2.15.1

@@ -1,0 +1,32 @@
+name: ui_kit
+description: "Shared design system: theme, typography, colors, and reusable widgets for the Student Management System."
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.7
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Core domain (for enums in widgets)
+  core:
+    path: ../core
+
+  # Fonts
+  google_fonts: ^6.2.1
+
+  # Icons
+  flutter_svg: ^2.0.15
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

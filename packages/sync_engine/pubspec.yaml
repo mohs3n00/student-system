@@ -1,0 +1,29 @@
+name: sync_engine
+description: "Offline sync engine: outbox pattern, pull sync, conflict resolution for the Student Management System."
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Domain + data
+  core:
+    path: ../core
+  data:
+    path: ../data
+
+  # Networking
+  connectivity_plus: ^6.1.4
+  supabase_flutter: ^2.8.4
+
+  # Drift (for SyncQueue table)
+  drift: ^2.26.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
